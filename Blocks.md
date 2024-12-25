@@ -8,7 +8,7 @@ Block of Ruby
 <img src="https://i.postimg.cc/3rqc77XN/crafting-grid-2.png" alt="Recipe" width="200">
 
 Ruby  
-<div style="display: flex; gap: 10px; align-items: center;">
+<div style="display: flex; gap: 10px; align-items: flex-start;">
   <div style="text-align: center;">
     <p>Blasting or Smelting</p>
     <img src="https://i.postimg.cc/9XvHbyNL/crafting-grid-3.png" alt="Recipe" width="200">
