@@ -1,3 +1,4 @@
 ### Crafting Recipes
-Ruby Block
-<br>Ruby Ingot
+<br>Ruby Block
+<br>Ruby
+<br>Edible Ruby
