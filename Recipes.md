@@ -1,4 +1,4 @@
-[Home](https://github.com/ModDev2042/mod/wiki/Home)
+[Home](https://github.com/ModDev2042/mod/wiki/Home)<br>
 Block of Raw Ruby  
 <img src="https://i.postimg.cc/QNbbMmgP/crafting-grid.png" alt="Recipe" width="200">
 
