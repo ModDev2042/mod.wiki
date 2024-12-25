@@ -15,4 +15,4 @@ Ruby
   <img src="https://i.postimg.cc/Px8cL5nS/crafting-grid-7.png" alt="Recipe" width="200">
 </div>
 Edible Ruby  
-<img src="https://i.postimg.cc/XvwtsPmL/crafting-grid-4.png" alt="Recipe" width="200">
+<br><img src="https://i.postimg.cc/XvwtsPmL/crafting-grid-4.png" alt="Recipe" width="200">
