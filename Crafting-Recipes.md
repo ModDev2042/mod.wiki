@@ -1,3 +1,3 @@
 ### Crafting Recipes
 Ruby Block
-Ruby Ingot
+<br>Ruby Ingot
