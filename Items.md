@@ -6,6 +6,7 @@
 <br>Food - Edible Ruby
 <img src="https://i.postimg.cc/nLDDsyMH/ruby-big.png" alt="Item" width="200">
 <br>Fuel - Scrap Wood
+<img src="https://i.postimg.cc/FHqSHrrW/edible-ruby-big.png" alt="Item" width="200">
 <img src="https://i.postimg.cc/76rTSKTS/scrap-wood-big.png" alt="Item" width="200">
 
 
