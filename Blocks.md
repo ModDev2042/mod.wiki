@@ -6,7 +6,6 @@ Block of Ruby
 <p align="left"><img src="https://i.postimg.cc/3rqc77XN/crafting-grid-2.png" alt="Crafting" width="200"></p>
 Ruby Ore
 <p align="left"><img src="https://i.postimg.cc/9XvHbyNL/crafting-grid-3.png" alt="Crafting" width="200"></p>
-Deepslate Ruby Ore
-<p align="left"><img src="" alt="Crafting" width="200"></p>
-Creeper Prime
-<p align="left"><img src="" alt="Crafting" width="200"></p>
+Edible Ruby
+<p align="left"><img src="https://i.postimg.cc/XvwtsPmL/crafting-grid-4.png" alt="Crafting" width="200"></p>
+
