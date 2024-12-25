@@ -1,7 +1,7 @@
 Block of Raw Ruby
 <p align="left"><img src="https://i.postimg.cc/QNbbMmgP/crafting-grid.png" alt="Crafting" width="200"></p>
 Raw Ruby
-<p align="left"><img src="https://i.postimg.cc/d36mS2jL/crafting-grid-1.png" alt="Crafting" width="200"></p>
+<p align="left"><img src="https://i.postimg.cc/d36mS2jL/crafting-grid-1.png" alt="Crafting" width="200"></p> <p align="left"><img src="https://i.postimg.cc/d36mS2jL/crafting-grid-1.png" alt="Crafting" width="200"></p>
 Block of Ruby
 <p align="left"><img src="https://i.postimg.cc/3rqc77XN/crafting-grid-2.png" alt="Crafting" width="200"></p>
 Ruby Ore
