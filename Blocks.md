@@ -10,7 +10,7 @@ Block of Ruby
 Ruby  
 <table style="border-collapse: collapse;">
   <tr>
-    <td style="text-align: center; border: 1px solid black;;">
+    <td style="text-align: center; border: 10px solid black;;">
       <img src="https://i.postimg.cc/9XvHbyNL/crafting-grid-3.png" alt="Recipe" width="200">
     </td>
     <td style="text-align: center; border: none;">
